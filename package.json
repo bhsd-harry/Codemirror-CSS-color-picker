@@ -23,7 +23,7 @@
 	"types": "dist/index.d.ts",
 	"sideEffects": false,
 	"scripts": {
-		"ls": "npm i --package-lock-only && npm ls --package-lock-only --all --omit=dev",
+		"ls": "npm i --package-lock-only && npm ls --package-lock-only -a --omit=dev",
 		"prepublishOnly": "npm run build",
 		"lint:ts": "tsc --noEmit && eslint --cache .",
 		"lint:md": "myMarkdownlint",
@@ -42,14 +42,14 @@
 	},
 	"devDependencies": {
 		"@bhsd/code-standard": "^5.0.0",
-		"@bhsd/test-util": "^3.2.1",
+		"@bhsd/test-util": "^3.3.0",
 		"@codemirror/language": "^6.13.1",
 		"@codemirror/lang-css": "^6.3.1",
 		"@codemirror/lang-html": "^6.4.12",
 		"@codemirror/state": "^6.7.6",
-		"@codemirror/view": "^6.43.14",
+		"@codemirror/view": "^6.43.15",
 		"culori": "^4.0.2",
-		"eslint": "^10.12.0",
+		"eslint": "^10.13.0",
 		"stylelint": "^17.16.0",
 		"typescript": "^6.0.3"
 	}
