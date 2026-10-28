@@ -1,6 +1,6 @@
-import config, {browserES10} from '@bhsd/code-standard';
+import config, {browserES10, getOxlintConfig} from '@bhsd/code-standard';
 
-export default [
+const oxlintConfig = getOxlintConfig([
 	{
 		ignores: ['**/*.js'],
 	},
@@ -23,4 +23,6 @@ export default [
 			],
 		},
 	},
-];
+]);
+
+export default oxlintConfig;

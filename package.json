@@ -25,10 +25,11 @@
 	"scripts": {
 		"ls": "npm i --package-lock-only && npm ls --package-lock-only -a --omit=dev",
 		"prepublishOnly": "npm run build",
-		"lint:ts": "tsc --noEmit && eslint --cache .",
+		"lint:ts": "tsc --noEmit && oxlint && eslint --cache .",
 		"lint:md": "myMarkdownlint",
 		"lint:css": "stylelint --cache '**/*.css'",
 		"lint": "npm run lint:ts && npm run lint:css && npm run lint:md",
+		"migrate": "oxlint-migrate",
 		"build": "tsc && eslint --no-config-lookup -c eslint.dist.js dist/*.js",
 		"test": "tsc -p test/tsconfig.json && testUtil test/dist/*.test.js"
 	},
@@ -37,19 +38,21 @@
 		"@codemirror/view": "^6.0.0"
 	},
 	"dependencies": {
-		"@bhsd/browser": "^2.1.1",
+		"@bhsd/browser": "^2.2.0",
 		"@bhsd/common": "^4.1.0"
 	},
 	"devDependencies": {
-		"@bhsd/code-standard": "^5.0.0",
+		"@bhsd/code-standard": "^5.1.0",
 		"@bhsd/test-util": "^3.3.0",
 		"@codemirror/language": "^6.13.1",
 		"@codemirror/lang-css": "^6.3.1",
 		"@codemirror/lang-html": "^6.4.12",
 		"@codemirror/state": "^6.7.6",
 		"@codemirror/view": "^6.43.15",
+		"@oxlint/migrate": "^1.89.0",
 		"culori": "^4.0.2",
-		"eslint": "^10.13.0",
+		"eslint": "^10.14.0",
+		"oxlint": "^1.89.0",
 		"stylelint": "^17.16.0",
 		"typescript": "^6.0.3"
 	}
