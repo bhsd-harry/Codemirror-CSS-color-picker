@@ -103,7 +103,7 @@ const colorPickersDecorations = (view: EditorView, discoverColors: DiscoverColor
 			},
 		});
 	}
-	return Decoration.set(widgets);
+	return Decoration.set(widgets, true);
 };
 
 const getBgImage = (fg: string, bg: string): string =>
