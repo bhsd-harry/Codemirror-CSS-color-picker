@@ -53,7 +53,7 @@
 		"culori": "^4.0.2",
 		"eslint": "^10.14.0",
 		"oxlint": "^1.89.0",
-		"stylelint": "^17.16.0",
+		"stylelint": "^18.1.0",
 		"typescript": "^6.0.3"
 	}
 }
