@@ -5,7 +5,7 @@ import {discoverColorsInCSS} from './css.js';
 import {colorToString, parseCallExpression, parseColorLiteral, parseNamedColor} from './color.js';
 import type {ViewUpdate, DecorationSet, PluginValue} from '@codemirror/view';
 import type {Range, Extension} from '@codemirror/state';
-import type {DiscoverColors, WidgetOptions, ColorData} from './types';
+import type {DiscoverColors, WidgetOptions, ColorData} from './types.js';
 
 export type {DiscoverColors, WidgetOptions};
 

@@ -1,6 +1,6 @@
 import {NodeProp} from '@lezer/common';
 import type {SyntaxNodeRef} from '@lezer/common';
-import type {ColorDiscovery, DiscoverColors} from './types';
+import type {ColorDiscovery, DiscoverColors} from './types.js';
 
 /**
  * Discovers colors in CSS code

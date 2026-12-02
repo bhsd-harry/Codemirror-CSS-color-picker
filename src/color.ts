@@ -1,6 +1,6 @@
 import {numToHex} from '@bhsd/common';
 import {rgba} from '@bhsd/browser/color';
-import type {WidgetOptions, RGB, ColorData} from './types';
+import type {WidgetOptions, RGB, ColorData} from './types.js';
 
 const parse = (color: string): Pick<ColorData, 'color' | 'alpha'> | false => {
 	const result = rgba(color);

@@ -1,10 +1,11 @@
-import config, {browserES10, getOxlintConfig} from '@bhsd/code-standard';
+import config, {browserES10, reDoS, getOxlintConfig} from '@bhsd/code-standard';
 
 const oxlintConfig = getOxlintConfig([
 	{
 		ignores: ['**/*.js'],
 	},
 	...config,
+	...reDoS,
 	browserES10,
 	{
 		files: ['**/*.ts'],
